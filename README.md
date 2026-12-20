@@ -1,15 +1,15 @@
-&#x20;\<div align="center">
 
-\<!-- ANIMATED HERO BANNER -->
+
+\<div align="center">
+
+\<!-- ANIMATED HEADER -->
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050A30,25:182C61,55:4B3F91,100:00D4FF&height=260&section=header&text=WELCOME%20TO%20MY%20PROFILE&fontSize=42&fontColor=FFFFFF&fontAlignY=40&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:050A30,25:182C61,55:4B3F91,100:00D4FF\&height=260\&section=header\&text=WELCOME%20TO%20MY%20PROFILE\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=40\&animation=twinkling)" width="100%"/>
 
-\<br/>
-
-\<!-- CONTINUOUS TYPEWRITER ANIMATION -->
+\<!-- ANIMATED NAME AND INTRODUCTION -->
 
 \<a href="[https://github.com/Incognito-busy](https://github.com/Incognito-busy)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=42&duration=2500&pause=1200&color=00D4FF&center=true&vCenter=true&width=850&height=100&lines=SHREEL+SINGH;PRE-FINAL+YEAR+CSE+STUDENT;SOFTWARE+DEVELOPER;AI+%26+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;TECH+EXPLORER+%26+PROBLEM+SOLVER&repeat=true&delete=true](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=800\&size=42\&duration=2500\&pause=1200\&color=00D4FF\&center=true\&vCenter=true\&width=850\&height=100\&lines=SHREEL+SINGH;PRE-FINAL+YEAR+CSE+STUDENT;SOFTWARE+DEVELOPER;AI+%26+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;TECH+EXPLORER+%26+PROBLEM+SOLVER\&repeat=true\&delete=true)" alt="Animated Introduction"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&duration=2500&pause=1200&color=00D4FF&center=true&vCenter=true&width=1000&height=120&lines=SHREEL+SINGH;PRE-FINAL+YEAR+CSE+STUDENT;SOFTWARE+DEVELOPER;AI+%26+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;TECH+EXPLORER+%26+PROBLEM+SOLVER&repeat=true&delete=true](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=800\&size=48\&duration=2500\&pause=1200\&color=00D4FF\&center=true\&vCenter=true\&width=1000\&height=120\&lines=SHREEL+SINGH;PRE-FINAL+YEAR+CSE+STUDENT;SOFTWARE+DEVELOPER;AI+%26+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;TECH+EXPLORER+%26+PROBLEM+SOLVER\&repeat=true\&delete=true)" alt="Animated Introduction"/>
 \</a>
 
 \<br/>
@@ -232,3 +232,4 @@ A database-driven application designed to manage microplastic detection data, sa
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:090979&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00d4ff,100:090979\&height=120\&section=footer)" width="100%"/>
 
 \</div>
+
