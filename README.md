@@ -1,105 +1,61 @@
+&#x20;\<div align="center">
 
+# 👋 Hi, I'm Shreel Singh
 
-\<div align="center">
+### Third-Year Computer Science Engineering Student | Software Developer | AI & ML Enthusiast
 
-\<!-- ANIMATED HEADER -->
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050A30,25:182C61,55:4B3F91,100:00D4FF&height=260&section=header&text=WELCOME%20TO%20MY%20PROFILE&fontSize=42&fontColor=FFFFFF&fontAlignY=40&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=0:050A30,25:182C61,55:4B3F91,100:00D4FF\&height=260\&section=header\&text=WELCOME%20TO%20MY%20PROFILE\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=40\&animation=twinkling)" width="100%"/>
-
-\<!-- ANIMATED NAME AND INTRODUCTION -->
-
-\<a href="[https://github.com/Incognito-busy](https://github.com/Incognito-busy)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=48&duration=2500&pause=1200&color=00D4FF&center=true&vCenter=true&width=1000&height=120&lines=SHREEL+SINGH;PRE-FINAL+YEAR+CSE+STUDENT;SOFTWARE+DEVELOPER;AI+%26+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;TECH+EXPLORER+%26+PROBLEM+SOLVER&repeat=true&delete=true](https://readme-typing-svg.demolab.com?font=Orbitron\&weight=800\&size=48\&duration=2500\&pause=1200\&color=00D4FF\&center=true\&vCenter=true\&width=1000\&height=120\&lines=SHREEL+SINGH;PRE-FINAL+YEAR+CSE+STUDENT;SOFTWARE+DEVELOPER;AI+%26+ML+ENTHUSIAST;FULL+STACK+DEVELOPER;TECH+EXPLORER+%26+PROBLEM+SOLVER\&repeat=true\&delete=true)" alt="Animated Introduction"/>
-\</a>
-
-\<br/>
-
-### 🎓 Computer Science Engineering | SRM Institute of Science and Technology
-
-**Building the Future, One Line of Code at a Time.**
-
-\<br/>
-
-\<a href="[https://github.com/Incognito-busy](https://github.com/Incognito-busy)">
-\<img src="[https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<img src="[https://komarev.com/ghpvc/?username=Incognito-busy&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=Incognito-busy\&style=for-the-badge\&color=blueviolet)" alt="Profile Views"/>
+**Building practical solutions through code, creativity and continuous learning.**
 
 \</div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 🚀 About Me
 
-```yaml
-Name: Shreel Singh
-Education: Pre-Final Year B.Tech CSE
-University: SRM Institute of Science and Technology
-
-Interests:
-  - Software Development
-  - Full Stack Development
-  - Artificial Intelligence
-  - Machine Learning
-  - Cybersecurity
-  - Data Structures & Algorithms
-
-Primary Language: Java
-Current Focus: Building practical software projects
-Goal: Becoming a skilled Software Engineer
-```
-
-- 🎓 Pursuing Computer Science Engineering at **SRM Institute of Science and Technology**.
-- 💻 Passionate about software development and emerging technologies.
-- 🧠 Practicing Data Structures and Algorithms using Java.
-- 🛡️ Exploring AI-powered cybersecurity applications.
-- 🌐 Learning backend architecture, REST APIs and database management.
-- 🚀 Turning ideas into practical software solutions.
+- 🎓 Pursuing B.Tech in Computer Science Engineering at **SRM Institute of Science and Technology**.
+- 💻 Interested in Software Engineering, Full Stack Development, Artificial Intelligence and Machine Learning.
+- ☕ Practicing Data Structures and Algorithms using Java.
+- 🛡️ Developing AI-powered applications with practical real-world use cases.
+- 🌐 Exploring backend architecture, REST APIs and database management.
+- 📈 Constantly improving my programming, analytical and problem-solving skills.
 
 ---
 
-## ⚡ TECH STACK & SKILLS
+## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+### Programming Languages
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=java,python,c,js&theme=dark](https://skillicons.dev/icons?i=java,python,c,js\&theme=dark)"/>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,python,c,js](https://skillicons.dev/icons?i=java,python,c,js)" />
 \</p>
 
-### 🎨 Frontend Development
+### Frontend Development
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=html,css,react,vite&theme=dark](https://skillicons.dev/icons?i=html,css,react,vite\&theme=dark)"/>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" />
 \</p>
 
-### ⚙️ Backend Development
+### Backend Development
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi\&theme=dark)"/>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" />
 \</p>
 
-### 🗄️ Databases & Machine Learning
+### Databases & Machine Learning
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn\&theme=dark)"/>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn)" />
 \</p>
 
-### 🔧 Tools & Platforms
+### Tools & Platforms
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman,linux\&theme=dark)"/>
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,linux)" /> \</p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## 💻 Featured Projects
 
-### 🛡️ 01. CyberShield
-
-**AI-Powered Cybersecurity Threat Detection**
-
-\<img src="[https://img.shields.io/badge/Domain-Cybersecurity-red?style=flat-square](https://img.shields.io/badge/Domain-Cybersecurity-red?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Technology-Machine_Learning-blue?style=flat-square](https://img.shields.io/badge/Technology-Machine_Learning-blue?style=flat-square)"/>
+### 1. 🛡️ CyberShield – AI-Powered Cybersecurity Threat Detection
 
 An intelligent cybersecurity application designed to identify potentially malicious and phishing URLs using machine learning.
 
@@ -110,20 +66,15 @@ An intelligent cybersecurity application designed to identify potentially malici
 - Extraction and analysis of 17 URL features.
 - Legitimate vs. phishing URL prediction.
 - Risk assessment and threat analysis.
-- Interactive React dashboard with detection analytics.
+- Interactive React dashboard for presenting detection results and analytics.
 
 **Tech Stack:** Python, FastAPI, React.js, JavaScript, Scikit-learn, Pandas, Joblib, Recharts.
 
 ---
 
-### 🧑‍💻 02. Smart Interview Platform
+### 2. 🧑‍💻 Smart Interview Platform – AI-Powered Interview Preparation
 
-**AI-Powered Technical Interview Preparation**
-
-\<img src="[https://img.shields.io/badge/Stack-MERN-green?style=flat-square](https://img.shields.io/badge/Stack-MERN-green?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Integration-OpenAI-purple?style=flat-square](https://img.shields.io/badge/Integration-OpenAI-purple?style=flat-square)"/>
-
-A full-stack MERN application designed to help students prepare for technical interviews through interactive DSA quizzes, AI mock interviews and coding practice.
+A MERN-stack interview preparation platform designed to help students improve their technical knowledge through DSA quizzes, AI-powered mock interviews and coding practice.
 
 **Key Features:**
 
@@ -131,20 +82,15 @@ A full-stack MERN application designed to help students prepare for technical in
 - AI mock interviewer integrated with OpenAI API.
 - Online coding compiler powered by Judge0.
 - Student progress tracking and performance analytics.
-- Competitive leaderboard.
-- Admin panel for quiz creation and management.
-- Authentication and environment-based configuration.
+- Leaderboard for competitive learning.
+- Admin panel for creating and managing quizzes.
+- Secure authentication and environment-based configuration.
 
 **Tech Stack:** MongoDB, Express.js, React.js, Node.js, OpenAI API, Judge0 API, JWT.
 
 ---
 
-### 🔬 03. Microplastic Detection System
-
-**Database-Driven Detection Management**
-
-\<img src="[https://img.shields.io/badge/Domain-DBMS-blue?style=flat-square](https://img.shields.io/badge/Domain-DBMS-blue?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Architecture-Full_Stack-orange?style=flat-square](https://img.shields.io/badge/Architecture-Full_Stack-orange?style=flat-square)"/>
+### 3. 🔬 Microplastic Detection System
 
 A database-driven application designed to manage microplastic detection data, sample information, sensor readings and spectral analysis.
 
@@ -160,58 +106,58 @@ A database-driven application designed to manage microplastic detection data, sa
 
 ---
 
-## 🧠 CURRENTLY EXPLORING
+## 📚 Currently Learning & Exploring
 
 - Advanced Data Structures and Algorithms.
 - Full Stack Web Development.
-- Backend Development and REST APIs.
-- Artificial Intelligence and Machine Learning.
+- Backend Development and REST API Architecture.
+- Machine Learning and Artificial Intelligence.
 - Database Design and Optimization.
 - Software Engineering and System Design.
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 📊 GitHub Statistics
 
 \<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Incognito-busy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Incognito-busy\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Incognito-busy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Incognito-busy\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"/>
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"/>
 
-\<br/>\<br/>
+\<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=Incognito-busy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Incognito-busy\&theme=tokyonight\&hide_border=true)" width="75%"/>
+\<img src="[https://streak-stats.demolab.com?user=Incognito-busy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Incognito-busy\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
 
 \</div>
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY
+## 📈 Contribution Activity
 
 \<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy&bg_color=0d1117&color=00d4ff&line=7b61ff&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy\&bg_color=0d1117\&color=00d4ff\&line=7b61ff\&point=ffffff\&area=true\&hide_border=true)" width="100%"/>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy\&theme=tokyo-night\&hide_border=true)" width="100%"/>
 
 \</div>
 
 ---
 
-## 🏆 GITHUB TROPHIES
+## 🏆 GitHub Achievements
 
 \<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=Incognito-busy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=Incognito-busy\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)" width="100%"/>
+\<img src="[https://github-profile-trophy.vercel.app/?username=Incognito-busy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=Incognito-busy\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4)" width="100%"/>
 
 \</div>
 
 ---
 
-## 🤝 CONNECT WITH ME
+## 🤝 Connect With Me
 
 \<div align="center">
 
-\<a href="[https://github.com/Incognito-busy](https://github.com/Incognito-busy)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/Incognito-busy](https://github.com/Incognito-busy)"> \<img src="[https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge\&logo=github)"/> \</a>
 
 \</div>
 
@@ -219,17 +165,10 @@ A database-driven application designed to manage microplastic detection data, sa
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:090979,100:00d4ff&height=3&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:090979,100:00d4ff\&height=3\&section=footer)" width="100%"/>
-
-### ✨ THINK. BUILD. INNOVATE. REPEAT.
-
-*"The best way to predict the future is to build it."*
+### 💡 "Code. Learn. Build. Repeat."
 
 **Thanks for visiting my profile!**
 
-⭐ Explore my repositories and follow my journey.
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,100:090979&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00d4ff,100:090979\&height=120\&section=footer)" width="100%"/>
+⭐ Feel free to explore my repositories and follow my journey.
 
 \</div>
-
