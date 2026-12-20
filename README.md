@@ -1,220 +1,197 @@
-```markdown
+<!-- Banner Header -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Shreel%20Singh&fontSize=52&fontAlignY=35&animation=twinkling&fontColor=fff&desc=Software%20Developer%20|%20AI%20%26%20ML%20Enthusiast%20|%20CS%20Undergrad&descAlignY=58&descSize=16" width="100%"/>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=220&section=header&text=Shreel%20Singh&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20Problem%20Solver&descSize=17&descAlignY=58" width="100%"/>
+<!-- Animated Typing SVG -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+practical+solutions+with+code.;Full-Stack+Web+Developer+(MERN+%26+FastAPI);Exploring+AI%2C+ML+%26+Cybersecurity;DSA+in+Java+%7C+System+Design+Enthusiast" alt="Typing SVG" />
+  </a>
+</div>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Third-Year+Computer+Science+Student;Full+Stack+Developer+in+Progress;AI+%26+Machine+Learning+Enthusiast;Building+Real-World+Projects;Always+Learning.+Always+Building." />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Incognito-busy&label=Profile%20Views&color=7aa2f7&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/Incognito-busy?tab=followers">
+    <img src="https://img.shields.io/github/followers/Incognito-busy?label=Followers&style=for-the-badge&color=9ece6a&logo=github" alt="Followers"/>
+  </a>
+  <a href="https://github.com/Incognito-busy">
+    <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20AI-bb9af7?style=for-the-badge" alt="Focus"/>
+  </a>
+</p>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Incognito-busy&style=for-the-badge&color=blueviolet"/>
-<img src="https://img.shields.io/github/followers/Incognito-busy?style=for-the-badge&color=blue&logo=github"/>
+## 🚀 About Me
 
+```yaml
+name: Shreel Singh
+education: B.Tech in Computer Science & Engineering @ SRMIST
+year: Third Year
+interests:
+  - Software Engineering & Backend Architecture
+  - Full-Stack Web Development (MERN / FastAPI)
+  - Artificial Intelligence & Machine Learning
+  - Cybersecurity & Real-World Problem Solving
+current_focus: DSA in Java | REST APIs | Database Design & Optimization
+```
+
+---
+
+## 🛠️ Tech Stack & Toolbox
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="180"><b>Languages</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark" alt="Languages" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Frontend</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" alt="Frontend" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Backend</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Databases & ML</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn&theme=dark" alt="Databases & ML" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Tools & Platforms</b></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" alt="Tools" />
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 💻 Featured Projects
 
-```yaml
-Name: Shreel Singh
-Education: B.Tech - Computer Science Engineering
-University: SRM Institute of Science and Technology
-Year: Third Year
-Primary Language: Java
-
-Interests:
-  - Software Engineering
-  - Full Stack Development
-  - Artificial Intelligence
-  - Machine Learning
-  - Cybersecurity
-  - Data Structures and Algorithms
-
-Currently Focusing:
-  - Real-World Project Development
-  - Backend Engineering
-  - Problem Solving
-  - AI-Powered Applications
-```
-
-💡 Passionate about transforming ideas into practical software solutions.
-
-🚀 Exploring the intersection of software engineering, artificial intelligence and cybersecurity while continuously strengthening my development skills.
-
----
-
-## ⚡ Tech Stack & Tools
-
-**💻 Programming Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,js&theme=dark"/>
-</p>
-
-**🎨 Frontend Development**
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark"/>
-</p>
-
-**⚙️ Backend Development**
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark"/>
-</p>
-
-**🗄️ Databases & Machine Learning**
-
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn&theme=dark"/>
-</p>
-
-**🔧 Developer Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark"/>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🛡️ CyberShield</h3>
+      <p align="center"><b>AI-Powered Cybersecurity Threat Detection</b></p>
+      <p>Intelligent web application that detects malicious and phishing URLs in real time using machine learning and URL feature engineering.</p>
+      <ul>
+        <li><b>ML Engine:</b> Random Forest model analyzing <b>17 URL features</b></li>
+        <li><b>Analytics:</b> Risk assessment, threat scoring & interactive charts</li>
+        <li><b>UI:</b> Modern React dashboard with Recharts visualizations</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🧑‍💻 Smart Interview Platform</h3>
+      <p align="center"><b>AI-Powered Technical Interview Prep</b></p>
+      <p>Full-stack MERN platform helping students sharpen technical skills via interactive quizzes, AI mock interviews, and live coding practice.</p>
+      <ul>
+        <li><b>AI & Compiler:</b> OpenAI-powered mock interviewer & Judge0 code execution</li>
+        <li><b>Gamification:</b> Progress analytics, leaderboards & DSA quizzes</li>
+        <li><b>Security:</b> JWT authentication & dedicated admin panel</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🔬 Microplastic Detection System</h3>
+      <p align="center"><b>Database-Driven Environmental Analysis Platform</b></p>
+      <p align="center">A structured full-stack system engineered to track microplastic samples, field locations, sensor metadata, and spectral analysis records with seamless backend API integration.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
+        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+## 📚 Currently Learning & Exploring
 
-### 🛡️ 01. CyberShield
-**AI-Powered Cybersecurity & Phishing Detection**
-
-<img src="https://img.shields.io/badge/Cybersecurity-Threat%20Detection-red?style=flat-square"/>
-<img src="https://img.shields.io/badge/ML-Random%20Forest-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/Status-Developed-success?style=flat-square"/>
-
-An intelligent cybersecurity application that analyzes URLs and identifies potentially malicious and phishing websites using machine learning.
-
-**Key Features**
-- Random Forest-based phishing URL classification.
-- Extraction and analysis of 17 URL features.
-- Legitimate vs. phishing URL prediction.
-- Risk assessment and threat analysis.
-- Interactive React dashboard with detection analytics.
-
-**Tech Stack**
-
-`Python` `FastAPI` `React.js` `JavaScript` `Scikit-learn` `Pandas` `Joblib` `Recharts`
-
----
-
-### 🧑‍💻 02. Smart Interview Platform
-**AI-Powered Interview Preparation System**
-
-<img src="https://img.shields.io/badge/Domain-Full%20Stack-purple?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI-OpenAI_API-blue?style=flat-square"/>
-<img src="https://img.shields.io/badge/Architecture-MERN-orange?style=flat-square"/>
-
-A comprehensive interview preparation platform designed to help students improve their technical skills through interactive assessments and AI-powered interview experiences.
-
-**Planned Features**
-- Interactive DSA quizzes and coding practice.
-- AI-powered mock interview system.
-- Online code execution using Judge0.
-- Student performance tracking and analytics.
-- Competitive leaderboard.
-- Admin dashboard for quiz management.
-- Secure authentication and role-based access.
-
-**Tech Stack**
-
-`MongoDB` `Express.js` `React.js` `Node.js` `OpenAI API` `Judge0 API` `JWT`
-
----
-
-### 🔬 03. Microplastic Detection System
-**Database-Driven Environmental Monitoring Application**
-
-<img src="https://img.shields.io/badge/Domain-Environmental%20Technology-green?style=flat-square"/>
-<img src="https://img.shields.io/badge/Database-MySQL-blue?style=flat-square"/>
-
-A database-driven application designed to manage microplastic detection information, sensor readings, sample records and spectral analysis.
-
-**Key Features**
-- Structured relational database management.
-- Sample and location tracking.
-- Sensor information management.
-- Spectral analysis records.
-- Backend API integration.
-
-**Tech Stack**
-
-`Python` `React.js` `JavaScript` `Node.js` `Express.js` `MySQL`
+- 🧠 **Data Structures & Algorithms** — Sharpening problem-solving in Java
+- ⚙️ **Backend & System Design** — Scalable REST APIs, caching & architecture
+- 🤖 **Applied AI & ML** — Turning models into deployable web apps
+- 🗄️ **Database Optimization** — Indexing, normalization & query performance
 
 ---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Incognito-busy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Incognito-busy&theme=tokyonight&hide_border=true"/>
-
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Incognito-busy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=0d1117"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0d1117"/>
 </div>
 
----
-
-## 📈 Contribution Activity
+<br/>
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
+  <img src="https://streak-stats.demolab.com?user=Incognito-busy&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak"/>
 </div>
 
----
-
-## 🏆 GitHub Achievements
+<br/>
 
 <div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Incognito-busy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%"/>
-
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" width="100%"/>
 </div>
 
----
+<br/>
 
-## 🎯 Currently Exploring
-
-- Advanced Data Structures and Algorithms using Java.
-- Full Stack Web Development.
-- Backend Engineering and REST API Architecture.
-- Artificial Intelligence and Machine Learning.
-- Database Design and Optimization.
-- Software Engineering and System Design.
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Incognito-busy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" width="100%"/>
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
 <div align="center">
-
-<a href="https://github.com/Incognito-busy">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:shreelsingh7659@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-### 💬 "Code. Learn. Build. Repeat."
-
-**Thanks for visiting my profile!**
-
-⭐ Explore my repositories and follow my journey.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:243B55,100:141E30&height=120&section=footer" width="100%"/>
-
+  <a href="https://github.com/Incognito-busy">
+    <img src="https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <!-- Uncomment and add your links below whenever you're ready! -->
+  <!--
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:YOUR-EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  -->
 </div>
-```
+
+<br/>
+
+<div align="center">
+  <i>💡 "Code. Learn. Build. Repeat."</i><br/>
+  <sub>Thanks for stopping by! If you like my work, feel free to leave a ⭐ on any repository.</sub>
+</div>
+
+<!-- Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
+</div>
