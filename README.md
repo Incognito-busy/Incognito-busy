@@ -32,7 +32,7 @@
     <td width="60%" valign="top">
       <h3 align="left"><b>Hey there, I'm Shreel! 👋</b></h3>
       <p>
-        I'm a <b>Third-Year B.Tech Computer Science & Engineering</b> student at <b>SRM Institute of Science and Technology</b> who loves turning ideas into fast, intelligent, and scalable software.
+        I'm a <b>Pre Final Year B.Tech Computer Science & Engineering</b> student at <b>SRM Institute of Science and Technology</b> who loves turning ideas into fast, intelligent, and scalable software.
       </p>
       <ul>
         <li>💻 <b>What I Build:</b> Full-stack web applications using <b>MERN</b> & <b>FastAPI</b></li>
