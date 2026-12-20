@@ -1,5 +1,4 @@
- 
-<div align="center">
+&#x20;\<div align="center">
 
 # 👋 Hi, I'm Shreel Singh
 
@@ -7,10 +6,7 @@
 
 **Building practical solutions through code, creativity and continuous learning.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge&logo=github)](https://github.com/Incognito-busy)
-[![Profile Views](https://komarev.com/ghpvc/?username=Incognito-busy&color=blueviolet&style=for-the-badge)](https://github.com/Incognito-busy)
-
-</div>
+\</div>
 
 ---
 
@@ -29,33 +25,31 @@
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c,js" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,python,c,js](https://skillicons.dev/icons?i=java,python,c,js)" />
+\</p>
 
 ### Frontend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" />
+\</p>
 
 ### Backend Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)" />
+\</p>
 
 ### Databases & Machine Learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn](https://skillicons.dev/icons?i=mysql,mongodb,postgres,sklearn)" />
+\</p>
 
 ### Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux" />
-</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,linux)" /> \</p>
 
 ---
 
@@ -66,6 +60,7 @@
 An intelligent cybersecurity application designed to identify potentially malicious and phishing URLs using machine learning.
 
 **Key Features:**
+
 - Machine learning-based phishing URL classification.
 - Random Forest classification model.
 - Extraction and analysis of 17 URL features.
@@ -75,15 +70,32 @@ An intelligent cybersecurity application designed to identify potentially malici
 
 **Tech Stack:** Python, FastAPI, React.js, JavaScript, Scikit-learn, Pandas, Joblib, Recharts.
 
-[![Repository](https://img.shields.io/badge/Explore_Project-181717?style=for-the-badge&logo=github)](https://github.com/Incognito-busy/CyberShield)
+---
+
+### 2. 🧑‍💻 Smart Interview Platform – AI-Powered Interview Preparation
+
+A MERN-stack interview preparation platform designed to help students improve their technical knowledge through DSA quizzes, AI-powered mock interviews and coding practice.
+
+**Key Features:**
+
+- Interactive DSA quiz system.
+- AI mock interviewer integrated with OpenAI API.
+- Online coding compiler powered by Judge0.
+- Student progress tracking and performance analytics.
+- Leaderboard for competitive learning.
+- Admin panel for creating and managing quizzes.
+- Secure authentication and environment-based configuration.
+
+**Tech Stack:** MongoDB, Express.js, React.js, Node.js, OpenAI API, Judge0 API, JWT.
 
 ---
 
-### 2. 🔬 Microplastic Detection System
+### 3. 🔬 Microplastic Detection System
 
 A database-driven application designed to manage microplastic detection data, sample information, sensor readings and spectral analysis.
 
 **Key Features:**
+
 - Structured database management.
 - Sample and location tracking.
 - Sensor information management.
@@ -107,53 +119,53 @@ A database-driven application designed to manage microplastic detection data, sa
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Incognito-busy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Incognito-busy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Incognito-busy\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Incognito-busy\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)"/>
 
-<br/>
+\<br/>
 
-<img src="https://streak-stats.demolab.com?user=Incognito-busy&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+\<img src="[https://streak-stats.demolab.com?user=Incognito-busy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Incognito-busy\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
 
-</div>
+\</div>
 
 ---
 
 ## 📈 Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy&theme=tokyo-night&hide_border=true" width="100%"/>
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Incognito-busy\&theme=tokyo-night\&hide_border=true)" width="100%"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🏆 GitHub Achievements
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Incognito-busy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%"/>
+\<img src="[https://github-profile-trophy.vercel.app/?username=Incognito-busy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=Incognito-busy\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4)" width="100%"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/Incognito-busy">
-<img src="https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge&logo=github"/>
-</a>
+\<a href="[https://github.com/Incognito-busy](https://github.com/Incognito-busy)">
+\<img src="[https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Incognito--busy-181717?style=for-the-badge\&logo=github)"/>
+\</a>
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### 💡 "Code. Learn. Build. Repeat."
 
@@ -161,4 +173,4 @@ A database-driven application designed to manage microplastic detection data, sa
 
 ⭐ Feel free to explore my repositories and follow my journey.
 
-</div>
+\</div>
