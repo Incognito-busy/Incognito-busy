@@ -3,7 +3,7 @@
 
 # 👋 Hi, I'm Shreel Singh
 
-### Third-Year Computer Science Engineering Student | Software Developer | AI & ML Enthusiast
+### Pre Final Year Computer Science Engineering Student | Software Developer | AI & ML Enthusiast
 
 **Building practical solutions through code, creativity and continuous learning.**
 
