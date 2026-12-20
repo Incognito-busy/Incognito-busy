@@ -1,10 +1,15 @@
-&#x20;\<div align="center">
+
+
+\<div align="center">
 
 # 👋 Hi, I'm Shreel Singh
 
 ### Third-Year Computer Science Engineering Student | Software Developer | AI & ML Enthusiast
 
 **Building practical solutions through code, creativity and continuous learning.**
+
+\
+
 
 \</div>
 
@@ -49,7 +54,9 @@
 
 ### Tools & Platforms
 
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,linux)" /> \</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,linux)" />
+\</p>
 
 ---
 
@@ -70,27 +77,11 @@ An intelligent cybersecurity application designed to identify potentially malici
 
 **Tech Stack:** Python, FastAPI, React.js, JavaScript, Scikit-learn, Pandas, Joblib, Recharts.
 
----
 
-### 2. 🧑‍💻 Smart Interview Platform – AI-Powered Interview Preparation
-
-A MERN-stack interview preparation platform designed to help students improve their technical knowledge through DSA quizzes, AI-powered mock interviews and coding practice.
-
-**Key Features:**
-
-- Interactive DSA quiz system.
-- AI mock interviewer integrated with OpenAI API.
-- Online coding compiler powered by Judge0.
-- Student progress tracking and performance analytics.
-- Leaderboard for competitive learning.
-- Admin panel for creating and managing quizzes.
-- Secure authentication and environment-based configuration.
-
-**Tech Stack:** MongoDB, Express.js, React.js, Node.js, OpenAI API, Judge0 API, JWT.
 
 ---
 
-### 3. 🔬 Microplastic Detection System
+### 2. 🔬 Microplastic Detection System
 
 A database-driven application designed to manage microplastic detection data, sample information, sensor readings and spectral analysis.
 
