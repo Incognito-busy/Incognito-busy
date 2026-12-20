@@ -22,19 +22,35 @@
 
 <br/>
 
-## 🚀 About Me
+<!-- Upgraded 3D-Style About Me Section -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=65&text=🚀%20ABOUT%20ME&fontSize=28&fontAlignY=52&fontColor=fff&animation=fadeIn" width="100%"/>
+</div>
 
-```yaml
-name: Shreel Singh
-education: B.Tech in Computer Science & Engineering @ SRMIST
-year: Third Year
-interests:
-  - Software Engineering & Backend Architecture
-  - Full-Stack Web Development (MERN / FastAPI)
-  - Artificial Intelligence & Machine Learning
-  - Cybersecurity & Real-World Problem Solving
-current_focus: DSA in Java | REST APIs | Database Design & Optimization
-```
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <h3 align="left"><b>Hey there, I'm Shreel! 👋</b></h3>
+      <p>
+        I'm a <b>Third-Year B.Tech Computer Science & Engineering</b> student at <b>SRM Institute of Science and Technology</b> who loves turning ideas into fast, intelligent, and scalable software.
+      </p>
+      <ul>
+        <li>💻 <b>What I Build:</b> Full-stack web applications using <b>MERN</b> & <b>FastAPI</b></li>
+        <li>🤖 <b>What Excites Me:</b> Applied <b>AI, Machine Learning & Cybersecurity</b></li>
+        <li>☕ <b>Daily Grind:</b> Mastering <b>Data Structures & Algorithms</b> in <b>Java</b></li>
+        <li>🏗️ <b>Deep Diving Into:</b> Backend architecture, REST APIs & database optimization</li>
+        <li>⚡ <b>Fun Fact:</b> Always balancing clean code with creative problem-solving</li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=1000&color=BB9AF7&background=0D111700&center=true&vCenter=true&multiline=true&width=280&height=120&lines=CODE.+BUILD.;SCALE.+REPEAT.;⚡+DEV+MODE+ON" alt="3D Style Dev Text" />
+      <br/>
+      <img src="https://img.shields.io/badge/Role-Full--Stack%20Dev-7aa2f7?style=for-the-badge&logo=codeforces&logoColor=white"/><br/>
+      <img src="https://img.shields.io/badge/Campus-SRMIST-9ece6a?style=for-the-badge&logo=academia&logoColor=white"/><br/>
+      <img src="https://img.shields.io/badge/Status-Open%20to%20Collabs-f7768e?style=for-the-badge&logo=github&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
